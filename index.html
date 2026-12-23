@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://data.geopf.fr https://s3.amazonaws.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>RTUD – Horaires et itinéraires de bus à Digne-les-Bains</title>
+<meta name="description" content="Itinéraires, horaires et plan des bus urbains de Digne-les-Bains : lignes 1, 2, 5 et doublage scolaire. Site indépendant, consultable hors connexion.">
+<meta name="theme-color" content="#0b6b3a">
+<meta property="og:title" content="RTUD – Les bus de Digne-les-Bains">
+<meta property="og:description" content="Itinéraires, horaires et plan des bus urbains de Digne-les-Bains.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RTUD">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/engine.js">
+<link rel="modulepreload" href="js/i18n.js">
+<script src="js/boot.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" width="0" height="0"><defs><symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1.5 1.5 0 0 1-1.5 1.5H15v-6H9v6H5.5A1.5 1.5 0 0 1 4 19z"/></symbol><symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13.5" rx="3"/><path d="M4 11.5h16M8 17.5V20M16 17.5V20M8 14.5h.01M16 14.5h.01"/></symbol><symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3.5 6.5v13L9 17l6 3 5.5-2.5v-13L15 7z"/><path d="M9 4v13M15 7v13"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol><symbol id="i-swap" viewBox="0 0 24 24"><path d="M8 4v15M4.5 7.5L8 4l3.5 3.5M16 20V5M12.5 16.5L16 20l3.5-3.5"/></symbol><symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></symbol><symbol id="i-share" viewBox="0 0 24 24"><path d="M9.5 14.5l5-5M8 11.5l-2.2 2.2a3.5 3.5 0 0 0 5 5L13 16.5M11 7.5l2.2-2.2a3.5 3.5 0 0 1 5 5L16 12.5"/></symbol><symbol id="i-walk" viewBox="0 0 24 24"><circle cx="13" cy="4.5" r="1.8"/><path d="M9 21l2.5-6-2-3 1.5-5 3 3 3 1M13.5 14l2 7M8 11l1.5-3"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.2h.01"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3.5h3l1.5 4.5L8.5 9.5a11 11 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 5.7 2 2 0 0 1 6 3.5z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 12.5l9 5 9-5"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><path d="M12 3l4 9H8z" fill="currentColor"/><path d="M12 21l-4-9h8z" opacity=".35" fill="currentColor"/></symbol></defs></svg>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+<header class="top">
+<div class="top-in">
+<a class="brand" href="#/" data-i18n-aria="brand.home" aria-label="RTUD, accueil"><img src="icons/icon-192.png" width="36" height="36" alt=""><span><b>RTUD</b><small data-i18n="brand.sub">Bus de Digne-les-Bains</small></span></a>
+<nav class="nav" data-i18n-aria="nav.main" aria-label="Navigation principale">
+<a href="#/" data-nav="accueil" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span data-i18n="tab.accueil">Itinéraire</span></a>
+<a href="#/lignes" data-nav="lignes"><svg class="ic" aria-hidden="true"><use href="#i-bus"/></svg><span data-i18n="tab.lignes">Horaires</span></a>
+<a href="#/plan" data-nav="plan"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="tab.plan">Plan</span></a>
+<a href="#/infos" data-nav="infos"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="tab.infos">Infos</span></a>
+<a href="#/reglages" data-nav="reglages"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg><span data-i18n="tab.reglages">Réglages</span></a>
+</nav>
+</div>
+</header>
+
+<main id="main" tabindex="-1">
+<div id="alerts" class="alerts"></div>
+
+<section class="view" id="v-accueil">
+<div class="hero">
+<svg class="land" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle class="sun" cx="1130" cy="96" r="38"/>
+<g class="stars"><circle cx="180" cy="60" r="1.6"/><circle cx="330" cy="110" r="1.2"/><circle cx="520" cy="44" r="1.7"/><circle cx="700" cy="92" r="1.2"/><circle cx="860" cy="40" r="1.5"/><circle cx="990" cy="120" r="1.1"/><circle cx="1290" cy="58" r="1.6"/><circle cx="1380" cy="130" r="1.2"/></g>
+<g class="cloud"><path d="M880 118h118a20 20 0 0 0 0-40 14 14 0 0 0-10 3 34 34 0 0 0-62-8 24 24 0 0 0-34 12 17 17 0 0 0-12 33z"/></g>
+<path class="m1" d="M0 268L92 214l64 26 96-78 70 44 86-66 58 30 92-88 74 62 60-28 98 74 82-44 96 72 88-60 92 38 74-30 118 76 100 34v184H0z"/>
+<path class="snow" d="M541 98L558 82l19 16-9-3-8 8-9-8z"/>
+<path class="m2" d="M0 320l110-46 120 34 132-66 118 50 108-34 140 58 126-52 118 44 140-62 126 50 102-26 100 36v154H0z"/>
+<g class="town"><path class="wall" d="M1010 352v-30h34v30zM1050 352v-40h30v40zM1086 352v-26h40v26zM1132 352v-36h28v36zM966 352v-24h38v24zM1166 352v-24h36v24z"/><path class="wall" d="M1088 326v-58h18v58z"/><path class="roof" d="M1006 322l21-14 21 14zM1046 312l19-13 19 13zM1128 316l18-12 18 12zM1108 326h22l-10-9h-12zM962 328l23-13 23 13zM1162 328l22-13 22 13zM1085 268l12-24 12 24z"/><path class="pane" d="M1020 332h6v8h-6zM1060 324h6v8h-6zM1142 328h6v8h-6zM1094 280h6v9h-6zM980 336h6v7h-6z"/></g>
+<path class="m3" d="M0 366q180-34 380-16t420-6 640 4v112H0z"/>
+<g class="lav"><path d="M60 372L-772 470"/><path d="M100 372L-680 470"/><path d="M140 372L-588 470"/><path d="M180 372L-496 470"/><path d="M220 372L-404 470"/><path d="M260 372L-312 470"/><path d="M300 372L-220 470"/><path d="M340 372L-128 470"/><path d="M380 372L-36 470"/><path d="M420 372L56 470"/><path d="M460 372L148 470"/><path d="M500 372L240 470"/><path d="M540 372L332 470"/><path d="M580 372L424 470"/><path d="M620 372L516 470"/><path d="M660 372L608 470"/><path d="M700 372L700 470"/><path d="M740 372L792 470"/><path d="M780 372L884 470"/><path d="M820 372L976 470"/><path d="M860 372L1068 470"/><path d="M900 372L1160 470"/><path d="M940 372L1252 470"/><path d="M980 372L1344 470"/><path d="M1020 372L1436 470"/><path d="M1060 372L1528 470"/><path d="M1100 372L1620 470"/><path d="M1140 372L1712 470"/><path d="M1180 372L1804 470"/><path d="M1220 372L1896 470"/><path d="M1260 372L1988 470"/><path d="M1300 372L2080 470"/><path d="M1340 372L2172 470"/></g>
+</svg>
+<div class="hero-in"><h1 data-i18n="hero.title">Où allez-vous dans Digne ?</h1>
+<p data-i18n="hero.lead">Trois lignes de bus et un doublage scolaire, avec tous les horaires, même sans connexion.</p></div>
+<div class="road" aria-hidden="true"><svg class="bus" viewBox="0 0 300 120" aria-hidden="true">
+<defs>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9f8ff"/><stop offset="1" stop-color="#9fd3ee"/></linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6b0" stop-opacity=".95"/><stop offset="1" stop-color="#fff6b0" stop-opacity="0"/></linearGradient>
+</defs>
+<ellipse cx="146" cy="108" rx="126" ry="5" fill="#000" opacity=".25"/>
+<g class="sl"><line x1="2" y1="44" x2="16" y2="44"/><line x1="0" y1="60" x2="14" y2="60"/><line x1="4" y1="76" x2="16" y2="76"/></g>
+<g class="puffs"><circle class="pf" cx="18" cy="88" r="4"/><circle class="pf p2" cx="18" cy="88" r="4"/><circle class="pf p3" cx="18" cy="88" r="4"/></g>
+<g class="body">
+<rect class="bd" x="20" y="22" width="252" height="66" rx="12"/>
+<path class="sk" d="M20 77 H272 V80 Q272 88 264 88 H28 Q20 88 20 80Z"/>
+<rect x="20" y="70" width="252" height="5" fill="#fff"/>
+<rect x="20" y="75" width="252" height="2.5" fill="#ffd23f"/>
+<rect x="20" y="22" width="252" height="66" rx="12" fill="url(#shine)"/>
+<rect x="116" y="15" width="58" height="8" rx="3" fill="#cfd8d2"/>
+<rect x="125" y="11" width="40" height="5" rx="2.5" fill="#b7c2bb"/>
+<line x1="60" y1="22" x2="55" y2="7" stroke="#333" stroke-width="1.4"/><circle cx="55" cy="7" r="1.8" fill="#ff3b30"/>
+<g class="win">
+<rect x="30" y="34" width="30" height="22" rx="4"/><rect x="66" y="34" width="30" height="22" rx="4"/><rect x="102" y="34" width="30" height="22" rx="4"/><rect x="138" y="34" width="30" height="22" rx="4"/>
+</g>
+<g fill="#2b4a6b" opacity=".7">
+<circle cx="45" cy="43" r="4.2"/><path d="M37 56 Q45 46 53 56Z"/>
+<circle cx="76" cy="44" r="3.6"/><path d="M70 56 Q76 48 82 56Z"/>
+<circle cx="117" cy="43" r="4.2"/><path d="M109 56 Q117 46 125 56Z"/>
+<circle cx="153" cy="44" r="3.6"/><path d="M147 56 Q153 48 159 56Z"/>
+</g>
+<g fill="#fff" opacity=".4"><path d="M34 56 L44 34 H50 L40 56Z"/><path d="M70 56 L80 34 H86 L76 56Z"/><path d="M106 56 L116 34 H122 L112 56Z"/><path d="M142 56 L152 34 H158 L148 56Z"/></g>
+<rect x="166" y="23" width="52" height="9" rx="2" fill="#111"/>
+<text x="192" y="30.2" text-anchor="middle" font-size="6.6" font-weight="800" fill="#ffb300">1 · Les Truyas</text>
+<g class="win"><rect x="180" y="36" width="15" height="34" rx="2"/><rect x="197" y="36" width="15" height="34" rx="2"/></g>
+<rect x="195" y="52" width="2" height="8" rx="1" fill="#555"/>
+<path class="win" d="M226 34 H262 Q270 36 270 46 V70 H226Z"/>
+<circle cx="241" cy="45" r="4.6" fill="#2b4a6b" opacity=".75"/><path d="M231 70 Q241 52 251 70Z" fill="#2b4a6b" opacity=".75"/>
+<circle cx="252" cy="60" r="5.5" fill="none" stroke="#333" stroke-width="1.3"/>
+<path d="M232 36 L246 36 L236 70 L228 70Z" fill="#fff" opacity=".3"/>
+<text x="30" y="68" font-size="11" font-weight="900" fill="#fff" letter-spacing="1">RTUD</text>
+<circle cx="84" cy="63.5" r="5.5" fill="#2a5db0"/><text x="84" y="66.4" text-anchor="middle" font-size="8" font-weight="900" fill="#fff">1</text>
+<ellipse cx="268" cy="74" rx="4" ry="3" fill="#fff7c2" class="hl"/>
+<rect x="20" y="72" width="3" height="5" rx="1" fill="#ff3b30"/>
+<rect x="268" y="81" width="8" height="7" rx="2" fill="#333"/><rect x="16" y="81" width="8" height="7" rx="2" fill="#333"/>
+<line x1="270" y1="44" x2="274" y2="44" stroke="#222" stroke-width="1.5"/><rect x="273" y="40" width="4" height="11" rx="1.5" fill="#222"/>
+</g>
+<circle cx="68" cy="90" r="19" fill="#0f2a1a"/><circle cx="226" cy="90" r="19" fill="#0f2a1a"/>
+<g transform="translate(68 90)"><g class="wh"><circle r="15" fill="#1b1b1b"/><circle r="9.5" fill="#d8dcdf"/><path d="M0 -9 V9 M-9 0 H9 M-6.4 -6.4 L6.4 6.4 M6.4 -6.4 L-6.4 6.4" stroke="#8a9096" stroke-width="1.6"/><circle r="3.2" fill="#777"/></g></g>
+<g transform="translate(226 90)"><g class="wh"><circle r="15" fill="#1b1b1b"/><circle r="9.5" fill="#d8dcdf"/><path d="M0 -9 V9 M-9 0 H9 M-6.4 -6.4 L6.4 6.4 M6.4 -6.4 L-6.4 6.4" stroke="#8a9096" stroke-width="1.6"/><circle r="3.2" fill="#777"/></g></g>
+<polygon class="beam" points="272,71 300,56 300,92 272,78" fill="url(#beam)"/>
+</svg></div>
+</div>
+<div class="wrap">
+<form class="planner" id="planner" novalidate>
+<div class="pl-row">
+<div class="field f-de"><label for="de" data-i18n="from">Départ</label>
+<div class="combo"><span class="dot" aria-hidden="true"></span><input id="de" type="text" role="combobox" aria-expanded="false" aria-controls="de-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" data-i18n-ph="combo.ph" placeholder="Nom de l’arrêt"><button type="button" class="in-btn" id="geo" data-i18n-aria="geo.btn" aria-label="Utiliser l’arrêt le plus proche"><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg></button>
+<ul id="de-list" class="opts" role="listbox" data-i18n-aria="from" hidden></ul></div></div>
+<button type="button" class="swap" id="swap" data-i18n-aria="swap" aria-label="Inverser départ et arrivée"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></button>
+<div class="field f-vers"><label for="vers" data-i18n="to">Arrivée</label>
+<div class="combo"><span class="dot" aria-hidden="true"></span><input id="vers" type="text" role="combobox" aria-expanded="false" aria-controls="vers-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="next" data-i18n-ph="combo.ph" placeholder="Nom de l’arrêt">
+<ul id="vers-list" class="opts" role="listbox" data-i18n-aria="to" hidden></ul></div></div>
+</div>
+<div class="pl-row2">
+<fieldset class="seg" id="when"><legend class="sr" data-i18n="when.title">Quand</legend>
+<label><input type="radio" name="when" value="now" checked><span data-i18n="when.now">Maintenant</span></label>
+<label><input type="radio" name="when" value="depart"><span data-i18n="when.depart">Partir à</span></label>
+<label><input type="radio" name="when" value="arrive"><span data-i18n="when.arrive">Arriver avant</span></label>
+</fieldset>
+<div class="dt" id="dt" hidden><label class="sr" for="wdate" data-i18n="when.date">Date</label><input type="date" id="wdate"><label class="sr" for="wtime" data-i18n="when.time">Heure</label><input type="time" id="wtime"></div>
+<button type="submit" class="btn primary" id="go"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="search.go">Voir les bus</span></button>
+</div>
+<p class="form-msg" id="formMsg" role="alert"></p>
+</form>
+
+<div class="cols">
+<div class="col-main">
+<section id="results" class="results" aria-labelledby="resT" tabindex="-1" hidden>
+<div class="res-head"><h2 id="resT"></h2><div class="acts"><button type="button" class="btn ghost" id="star"></button><button type="button" class="btn ghost" id="share"></button></div></div>
+<div id="out"></div>
+</section>
+<section id="mine" hidden>
+<h2 data-i18n="mine.title">Vos trajets</h2>
+<div id="fav" class="mytrips"></div>
+<h3 id="recT" data-i18n="recent" hidden>Récents</h3>
+<div id="rec" class="chips"></div>
+</section>
+<section>
+<h2 data-i18n="lines.title">Les lignes</h2>
+<div id="homeLines" class="hlines"></div>
+</section>
+</div>
+<aside class="col-side" id="homeSide"></aside>
+</div>
+</div>
+</section>
+
+<section class="view" id="v-lignes" hidden>
+<div class="wrap">
+<div class="vhead"><h1 data-i18n="lines.h1">Horaires des lignes</h1>
+<div class="combo find"><label class="sr" for="q" data-i18n="search.label">Rechercher un arrêt ou une ligne</label><svg class="ic lead" aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" role="combobox" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" data-i18n-ph="search.ph" placeholder="Rechercher un arrêt ou une ligne"><ul id="q-list" class="opts" role="listbox" data-i18n-aria="search.label" hidden></ul></div></div>
+<div id="lcards" class="lcards" role="group" data-i18n-aria="lines.title"></div>
+<div class="lcols">
+<div class="lside">
+<p id="linfo" class="linfo"></p>
+<div id="ldirs" class="dirs" role="group" data-i18n-aria="map.dirs"></div>
+<div id="track"></div>
+</div>
+<div class="lmain" id="lmain">
+<div class="lhead"><div><h2 id="lstopT"></h2><p id="lstopS" class="mute"></p></div>
+<div class="field daypick"><label for="lday" data-i18n="when.day">Jour</label><input type="date" id="lday"></div></div>
+<div class="field lstop-f"><label for="lstop" data-i18n="stop.label">Arrêt</label><select id="lstop"></select></div>
+<div id="outL"><p class="msg" data-i18n="loading">Chargement des horaires…</p></div>
+</div>
+</div>
+<details class="full" id="full"><summary><span data-i18n="full.title">Fiche horaire complète</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><div id="fullBody"></div></details>
+</div>
+</section>
+
+<section class="view" id="v-infos" hidden>
+<div class="wrap narrow"><h1 data-i18n="info.title">Infos voyageurs</h1><div id="infoBody" class="info"></div></div>
+</section>
+
+<section class="view" id="v-reglages" hidden>
+<div class="wrap narrow"><h1 data-i18n="set.title">Réglages</h1><div id="setBody" class="sets"></div></div>
+</section>
+</main>
+
+<section class="view plan-page" id="v-plan" data-i18n-aria="tabfull.plan" aria-label="Plan du réseau" hidden>
+<h1 class="sr" data-i18n="tabfull.plan">Plan du réseau</h1>
+<div id="mapBox" class="mapbox" role="region" data-i18n-aria="map.title"><div class="skel" aria-hidden="true"></div></div>
+<div class="pl-top">
+<div id="mapFilters" class="pl-chips" role="group" data-i18n-aria="map.filters"></div>
+<button type="button" id="plMore" class="pl-round" aria-expanded="false" aria-controls="plPanel" data-i18n-aria="map.more"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg></button>
+</div>
+<div id="plPanel" class="pl-panel" hidden></div>
+<div class="pl-fab">
+<button type="button" id="plZin" class="pl-round" data-i18n-aria="map.zin"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button>
+<button type="button" id="plZout" class="pl-round" data-i18n-aria="map.zout"><svg class="ic" aria-hidden="true"><use href="#i-minus"/></svg></button>
+<button type="button" id="plRec" class="pl-round" data-i18n-aria="map.rec"><svg class="ic" aria-hidden="true"><use href="#i-locate"/></svg></button>
+<div class="pl-modewrap"><button type="button" id="plMode" class="pl-round" aria-expanded="false" aria-controls="plModes" data-i18n-aria="map.mode"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></button>
+<div id="plModes" class="pl-modes" role="radiogroup" data-i18n-aria="map.mode" hidden></div></div>
+<button type="button" id="plCompass" class="pl-round" data-i18n-aria="map.compass" hidden><span id="plCompassIcon" class="cmp"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></span></button>
+<button type="button" id="plSchema" class="pl-round" data-i18n-aria="map.schema"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg></button>
+</div>
+<div id="mapToast" class="pl-toast" role="status"></div>
+<div id="mapSel" class="pl-sheet" role="region" aria-live="polite" data-i18n-aria="map.sheet"></div>
+<div id="planSheet" class="pl-over" role="dialog" aria-modal="true" data-i18n-aria="map.schema" hidden>
+<div class="pl-oh"><h2 data-i18n="map.schema"></h2><button type="button" id="plOverClose" class="pl-round" data-i18n-aria="map.close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+<div id="plan"></div>
+</div>
+</section>
+<footer class="foot"><div class="foot-in">
+<p><b data-i18n="foot.indep">Site indépendant, non officiel.</b> <span data-i18n="foot.theory">Horaires théoriques, sans information en temps réel. En cas de doute, fiez-vous aux horaires officiels.</span></p>
+<p id="footSrc"></p>
+</div></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="msg warn">RTUD a besoin de JavaScript pour afficher les horaires. / RTUD needs JavaScript.</p></noscript>
+</body>
+</html>

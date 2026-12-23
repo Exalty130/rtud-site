@@ -1,0 +1,37 @@
+{
+ "_aide": "Calendrier scolaire utilisé pour la ligne scolaire (doublage). Chaque période est un jour de début et un jour de fin INCLUS sans classe (AAAA-MM-JJ). Hors de la couverture (avant start ou après coverageEnd), l’appli ne sait pas : elle affiche la ligne avec un avertissement.",
+ "zone": "B",
+ "source": "Ministère de l’Éducation nationale – calendrier scolaire 2026-2027, zone B",
+ "start": "2026-09-01",
+ "coverageEnd": "2027-08-31",
+ "vacances": [
+  [
+   "2026-10-17",
+   "2026-11-01"
+  ],
+  [
+   "2026-12-19",
+   "2027-01-03"
+  ],
+  [
+   "2027-02-20",
+   "2027-03-07"
+  ],
+  [
+   "2027-04-17",
+   "2027-05-02"
+  ],
+  [
+   "2027-07-03",
+   "2027-08-31"
+  ]
+ ],
+ "joursSansClasse": [
+  "2026-11-11",
+  "2027-03-29",
+  "2027-05-06",
+  "2027-05-07",
+  "2027-05-17"
+ ],
+ "note": "Zone B supposée pour Digne-les-Bains (académie d’Aix-Marseille). Jours sans classe hors vacances : jours fériés (11 novembre, lundi de Pâques, Ascension, lundi de Pentecôte) et pont de l’Ascension, à recouper avec l’établissement."
+}

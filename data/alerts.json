@@ -1,0 +1,13 @@
+{
+ "_aide": "Bandeau de perturbations. Un objet par message : id, niveau (info ou alerte), fr, en, debut (AAAA-MM-JJ), fin (AAAA-MM-JJ ou null si sans fin). Retirer l’objet ou renseigner fin pour l’arrêter.",
+ "alerts": [
+  {
+   "id": "centre-ville-2025",
+   "niveau": "info",
+   "debut": "2025-09-29",
+   "fin": null,
+   "fr": "Depuis le 29 septembre 2025, certains arrêts du centre-ville ne sont temporairement plus desservis.",
+   "en": "Since 29 September 2025, some town-centre stops are temporarily not served."
+  }
+ ]
+}

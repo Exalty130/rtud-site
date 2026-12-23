@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "RTUD – Transports urbains dignois",
+  "short_name": "RTUD",
+  "description": "Itinéraires, horaires et plan des bus urbains de Digne-les-Bains. Site indépendant.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f7f3",
+  "theme_color": "#0b6b3a",
+  "lang": "fr",
+  "categories": ["travel", "navigation"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "shortcuts": [
+    { "name": "Horaires des lignes", "url": "./#/lignes" },
+    { "name": "Plan du réseau", "url": "./#/plan" }
+  ]
+}

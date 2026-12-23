@@ -1,0 +1,4 @@
+{
+ "_aide": "Liste des annonceurs RTUD Ads. Ajouter un objet par campagne. Champs : id, nom, message, lien, image (optionnel), debut et fin (AAAA-MM-JJ), actif (true/false), emplacement (\"horaires\"). Laisser la liste vide tant qu'aucun annonceur n'est signé. Aucun faux annonceur.",
+ "ads": []
+}
